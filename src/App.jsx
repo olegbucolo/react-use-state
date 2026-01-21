@@ -1,6 +1,6 @@
 import './App.css';
 import { HeaderMain } from './components/HeaderMain';
-import {LangSelectFeature} from './components/LangSelectFeature';
+import { LangSelectFeature } from './components/LangSelectFeature';
 
 function App() {
 
@@ -8,7 +8,6 @@ function App() {
     <>
       <HeaderMain />
       <LangSelectFeature />
-
     </>
   )
 }
