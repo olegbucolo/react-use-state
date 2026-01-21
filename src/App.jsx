@@ -1,14 +1,14 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
+import './App.css';
+import { HeaderMain } from './components/HeaderMain';
+import {LangSelectFeature} from './components/LangSelectFeature';
 
 function App() {
-  const [count, setCount] = useState(0)
 
   return (
     <>
-     
+      <HeaderMain />
+      <LangSelectFeature />
+
     </>
   )
 }
